@@ -1,0 +1,36 @@
+# Exemple de depart. Tout est modifiable en jeu via /collectionadmin.
+# Modes : PICKUP (ramassage), BREAK (casse de blocs), KILL (kills de mobs)
+# Commandes de recompense : %player% = nom du joueur (sans /)
+categories:
+  mineur:
+    name: "&bMineur"
+    icon: DIAMOND_PICKAXE
+    collections:
+      diamant:
+        name: "&bDiamant"
+        icon: DIAMOND
+        mode: PICKUP
+        target: DIAMOND
+        tiers:
+          '50':
+            reward: "&e5 diamants"
+            commands:
+              - "give %player% diamond 5"
+          '500':
+            reward: "&e32 diamants"
+            commands:
+              - "give %player% diamond 32"
+  combat:
+    name: "&cCombat"
+    icon: DIAMOND_SWORD
+    collections:
+      zombie:
+        name: "&2Zombies"
+        icon: ROTTEN_FLESH
+        mode: KILL
+        target: ZOMBIE
+        tiers:
+          '100':
+            reward: "&e10 pommes en or"
+            commands:
+              - "give %player% golden_apple 10"
